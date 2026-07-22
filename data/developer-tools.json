@@ -46,5 +46,16 @@
             "agent",
             "coding"
         ]
+    },
+    {
+        "name": "light-ocr",
+        "github": "https://github.com/arcships/light-ocr",
+        "description": "Fast, offline OCR library and CLI for Node.js and C++.",
+        "category": "Developer Tools",
+        "tags": [
+            "ocr",
+            "nodejs",
+            "cpp"
+        ]
     }
 ]
